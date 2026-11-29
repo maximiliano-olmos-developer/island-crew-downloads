@@ -13,9 +13,9 @@ Tu centro de control para cartas, publicaciones, anuncios y música con IA. Todo
 </p>
 
 <p align="center">
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/Descargar_para_macOS-1.1.0-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="macOS"></a>
+  <a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/Descargar_para_macOS-1.1.0-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="macOS"></a>
   &nbsp;
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/Descargar_para_Windows-RC3_en_prueba-F5B84A?style=for-the-badge&logo=windows&logoColor=black" alt="Windows"></a>
+  <a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/Descargar_para_Windows-RC3_en_prueba-F5B84A?style=for-the-badge&logo=windows&logoColor=black" alt="Windows"></a>
 </p>
 
 <p align="center">
@@ -24,8 +24,8 @@ Tu centro de control para cartas, publicaciones, anuncios y música con IA. Todo
   <img src="https://img.shields.io/badge/Windows-10%2F11_(RC3)-F5B84A?style=flat-square&logo=windows&logoColor=black" alt="Windows">
   <img src="https://img.shields.io/badge/gratis-100%25-2EA44F?style=flat-square" alt="free">
   <img src="https://img.shields.io/badge/sin_telemetría-✔-2EA44F?style=flat-square" alt="no telemetry">
-  <img src="https://img.shields.io/github/downloads/MAXIMILIANOGROSS/island-crew-downloads/total?style=flat-square&color=E8A317&label=descargas" alt="downloads">
-  <img src="https://img.shields.io/github/last-commit/MAXIMILIANOGROSS/island-crew-downloads?style=flat-square&color=8E44AD&label=actualizado" alt="updated">
+  <img src="https://img.shields.io/github/downloads/maximiliano-olmos-developer/island-crew-downloads/total?style=flat-square&color=E8A317&label=descargas" alt="downloads">
+  <img src="https://img.shields.io/github/last-commit/maximiliano-olmos-developer/island-crew-downloads?style=flat-square&color=8E44AD&label=actualizado" alt="updated">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ Tu centro de control para cartas, publicaciones, anuncios y música con IA. Todo
   <a href="docs/CABRA-BEATS.md">Cabra Beats</a> ·
   <a href="docs/FAQ.md">FAQ</a> ·
   <a href="docs/SOPORTE.md">Soporte</a> ·
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases">Releases</a>
+  <a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases">Releases</a>
 </p>
 
 ---
@@ -51,7 +51,7 @@ Tu centro de control para cartas, publicaciones, anuncios y música con IA. Todo
 **Versión 1.1.0** · incluye Cabra Beats<br>
 Mac con chip Apple (M1 o posterior)
 
-**[⬇️ Descargar el ZIP · 71,7 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Descargar el ZIP · 71,7 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Guía: [instalación](docs/INSTALACION.md) · [FAQ](docs/FAQ.md)</sub>
 
@@ -63,7 +63,7 @@ Mac con chip Apple (M1 o posterior)
 **Versión 1.0.0-RC3** · funciona en Windows · sin Cabra Beats<br>
 Windows 10/11 (64 bits)
 
-**[⬇️ Descargar el EXE · 28,4 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
+**[⬇️ Descargar el EXE · 28,4 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
 
 <sub>Guía: [instalación](docs/README-INSTALACION-WINDOWS.md) · [FAQ](docs/FAQ-WINDOWS.md)</sub>
 
@@ -72,7 +72,7 @@ Windows 10/11 (64 bits)
 </table>
 
 > [!NOTE]
-> **Novedad 1.1.0:** Cabra Beats (música con IA) viene ya dentro de la suite de Mac. Todas las versiones: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
+> **Novedad 1.1.0:** Cabra Beats (música con IA) viene ya dentro de la suite de Mac. Todas las versiones: [Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases).
 
 ---
 
@@ -187,8 +187,8 @@ Cómo comprobarlo: [Verificar integridad](docs/VERIFICAR-INTEGRIDAD.md).
 
 | Versión | Nota | SHA-256 |
 |---|---|---|
-| [macOS 1.0.0](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Sin Cabra Beats. Sustituida por la 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (aparte)](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Ya no hace falta: la 1.1.0 la incluye. | `36203aec3baa211f…` |
+| [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Sin Cabra Beats. Sustituida por la 1.1.0. | `b9d6f1ed80d4bdfc…` |
+| [Cabra Beats 1.0.0 (aparte)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Ya no hace falta: la 1.1.0 la incluye. | `36203aec3baa211f…` |
 
 </details>
 

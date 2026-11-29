@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import readme_kit as K
 
 LI = "https://www.linkedin.com/in/maximiliano-olmos-sanchez/"
-REL = "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/"
+REL = "https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/"
 MAC = REL + "island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"
 WIN = REL + "island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"
 U = "assets/ui/"

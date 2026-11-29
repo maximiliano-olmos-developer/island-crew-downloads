@@ -13,7 +13,7 @@
 
 菜单、帖子、广告和 AI 音乐的控制中心。一切集中在一处，运行在你自己的电脑上。
 
-<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88-1.1.0-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-RC3-FFB52E?style=for-the-badge&labelColor=07132D" alt="Windows"></a>
+<a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20macOS%20%E7%89%88-1.1.0-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20Windows%20%E7%89%88-RC3-FFB52E?style=for-the-badge&labelColor=07132D" alt="Windows"></a>
 
 <img src="assets/ui/ticker-zh.svg" alt="status" width="100%">
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -35,7 +35,7 @@
 **版本 1.1.0** · 内含 Cabra Beats<br>
 搭载 Apple 芯片的 Mac（M1 或更新）
 
-**[⬇️ 下载 ZIP · 71.7 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ 下载 ZIP · 71.7 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>指南：[安装](docs/INSTALACION.md) · [常见问题](docs/FAQ.md)（西班牙语）</sub>
 
@@ -47,7 +47,7 @@
 **版本 1.0.0-RC3** · 可在 Windows 上运行 · 不含 Cabra Beats<br>
 Windows 10/11（64 位）
 
-**[⬇️ 下载 EXE · 28.4 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
+**[⬇️ 下载 EXE · 28.4 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
 
 <sub>指南：[安装](docs/README-INSTALACION-WINDOWS.md) · [常见问题](docs/FAQ-WINDOWS.md)（西班牙语）</sub>
 
@@ -56,7 +56,7 @@ Windows 10/11（64 位）
 </table>
 
 > [!NOTE]
-> **1.1.0 新功能：** Cabra Beats（AI 音乐）现已内置在 Mac 版套件中。所有版本：[Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases)。
+> **1.1.0 新功能：** Cabra Beats（AI 音乐）现已内置在 Mac 版套件中。所有版本：[Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases)。
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
 
@@ -211,8 +211,8 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 
 | 版本 | 说明 | SHA-256 |
 |---|---|---|
-| [macOS 1.0.0](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | 不含 Cabra Beats。已被 1.1.0 取代。 | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0（单独）](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | 已不再需要：1.1.0 已包含。 | `36203aec3baa211f…` |
+| [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | 不含 Cabra Beats。已被 1.1.0 取代。 | `b9d6f1ed80d4bdfc…` |
+| [Cabra Beats 1.0.0（单独）](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | 已不再需要：1.1.0 已包含。 | `36203aec3baa211f…` |
 
 </details>
 

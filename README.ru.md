@@ -13,7 +13,7 @@
 
 Твой центр управления меню, публикациями, рекламой и ИИ-музыкой. Всё в одном месте, на твоём собственном компьютере.
 
-<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20macOS-1.1.0-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-RC3-FFB52E?style=for-the-badge&labelColor=07132D" alt="Windows"></a>
+<a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20macOS-1.1.0-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;<a href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20Windows-RC3-FFB52E?style=for-the-badge&labelColor=07132D" alt="Windows"></a>
 
 <img src="assets/ui/ticker-ru.svg" alt="status" width="100%">
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -35,7 +35,7 @@
 **Версия 1.1.0** · с Cabra Beats<br>
 Mac на чипе Apple (M1 или новее)
 
-**[⬇️ Скачать ZIP · 71,7 МБ](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Скачать ZIP · 71,7 МБ](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Руководство: [установка](docs/INSTALACION.md) · [FAQ](docs/FAQ.md) (на испанском)</sub>
 
@@ -47,7 +47,7 @@ Mac на чипе Apple (M1 или новее)
 **Версия 1.0.0-RC3** · работает в Windows · без Cabra Beats<br>
 Windows 10/11 (64 бита)
 
-**[⬇️ Скачать EXE · 28,4 МБ](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
+**[⬇️ Скачать EXE · 28,4 МБ](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
 
 <sub>Руководство: [установка](docs/README-INSTALACION-WINDOWS.md) · [FAQ](docs/FAQ-WINDOWS.md) (на испанском)</sub>
 
@@ -56,7 +56,7 @@ Windows 10/11 (64 бита)
 </table>
 
 > [!NOTE]
-> **Новое в 1.1.0:** Cabra Beats (ИИ-музыка) теперь входит в пакет для Mac. Все версии: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
+> **Новое в 1.1.0:** Cabra Beats (ИИ-музыка) теперь входит в пакет для Mac. Все версии: [Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases).
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
 
@@ -211,8 +211,8 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 
 | Версия | Примечание | SHA-256 |
 |---|---|---|
-| [macOS 1.0.0](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Без Cabra Beats. Заменена версией 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (отдельно)](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `36203aec3baa211f…` |
+| [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Без Cabra Beats. Заменена версией 1.1.0. | `b9d6f1ed80d4bdfc…` |
+| [Cabra Beats 1.0.0 (отдельно)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `36203aec3baa211f…` |
 
 </details>
 

@@ -17,7 +17,7 @@ Twoje centrum sterowania menu, postami, reklamami i muzyką AI. Wszystko w jedny
 **Wersja 1.1.0** · z Cabra Beats<br>
 Mac z układem Apple (M1 lub nowszy)
 
-**[⬇️ Pobierz ZIP · 71,7 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Pobierz ZIP · 71,7 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Przewodnik: [instalacja](docs/INSTALACION.md) · [FAQ](docs/FAQ.md) (po hiszpańsku)</sub>
 
@@ -29,7 +29,7 @@ Mac z układem Apple (M1 lub nowszy)
 **Wersja 1.0.0-RC3** · działa w Windows · bez Cabra Beats<br>
 Windows 10/11 (64 bity)
 
-**[⬇️ Pobierz EXE · 28,4 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
+**[⬇️ Pobierz EXE · 28,4 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
 
 <sub>Przewodnik: [instalacja](docs/README-INSTALACION-WINDOWS.md) · [FAQ](docs/FAQ-WINDOWS.md) (po hiszpańsku)</sub>
 
@@ -38,7 +38,7 @@ Windows 10/11 (64 bity)
 </table>
 
 > [!NOTE]
-> **Nowość w 1.1.0:** Cabra Beats (muzyka AI) jest teraz w pakiecie na Maca. Wszystkie wersje: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
+> **Nowość w 1.1.0:** Cabra Beats (muzyka AI) jest teraz w pakiecie na Maca. Wszystkie wersje: [Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases).
 
 ---
 
@@ -153,8 +153,8 @@ Jak sprawdzić: [Weryfikacja integralności](docs/VERIFICAR-INTEGRIDAD.md) (po h
 
 | Wersja | Uwaga | SHA-256 |
 |---|---|---|
-| [macOS 1.0.0](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Bez Cabra Beats. Zastąpiona przez 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (osobno)](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Już niepotrzebne: 1.1.0 je zawiera. | `36203aec3baa211f…` |
+| [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Bez Cabra Beats. Zastąpiona przez 1.1.0. | `b9d6f1ed80d4bdfc…` |
+| [Cabra Beats 1.0.0 (osobno)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Już niepotrzebne: 1.1.0 je zawiera. | `36203aec3baa211f…` |
 
 </details>
 
