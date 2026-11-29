@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-ru.svg" alt="ISLAND CREW SUITE" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
+
 <h3>Твой центр управления меню, постами, рекламой и ИИ-музыкой на твоём компьютере.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">

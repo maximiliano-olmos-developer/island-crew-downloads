@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-en.svg" alt="ISLAND CREW SUITE" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
+
 <a href="#a-download"><img src="assets/ui/nav-en-download.svg" alt="DOWNLOAD" height="44"></a> <a href="#a-steps"><img src="assets/ui/nav-en-steps.svg" alt="3 STEPS" height="44"></a> <a href="#a-included"><img src="assets/ui/nav-en-included.svg" alt="WHAT'S INCLUDED" height="44"></a> <a href="#a-beats"><img src="assets/ui/nav-en-beats.svg" alt="CABRA BEATS" height="44"></a> <a href="docs/FAQ.md"><img src="assets/ui/nav-en-faq.svg" alt="FAQ" height="44"></a>
 
 <h3>Your island. Your workflow. Your crew.</h3>

@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-zh.svg" alt="ISLAND CREW SUITE" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
+
 <h3>在你自己的电脑上管理菜单、帖子、广告和 AI 音乐的控制中心。</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">

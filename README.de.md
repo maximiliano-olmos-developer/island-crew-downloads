@@ -4,6 +4,8 @@
 
 <img src="assets/ui/hero-de.svg" alt="ISLAND CREW SUITE" width="100%">
 
+<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
+
 <h3>Dein Kontrollzentrum für Speisekarten, Posts, Anzeigen und KI-Musik auf deinem eigenen Computer.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
