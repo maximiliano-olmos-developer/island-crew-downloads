@@ -237,7 +237,7 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 </details>
 
 <p align="center">
-  Maximiliano Olmos Sánchez 为 Island Crew Marketing 开发的软件。保留所有权利；通过免费许可证授予免费使用权。
+  <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez/"><b>Maximiliano Olmos Sánchez</b></a> 为 Island Crew Marketing 开发的软件。 保留所有权利；通过免费许可证授予免费使用权。
 </p>
 
 <div align="center">
