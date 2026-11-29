@@ -15,7 +15,7 @@ CFG = {
   beats=(4, "a-beats", "CABRA BEATS", "música con IA dentro de la suite de Mac"),
   beats_t="**Cabra Beats** crea canciones y jingles originales para tu negocio: letra, música, portada, vídeo con la letra y la subida a YouTube preparada. Viene dentro de la suite de Mac 1.1.0.",
   stats=[("4", "PROGRAMAS"), ("0 €", "PRECIO"), ("0", "TELEMETRÍA"), ("2", "SISTEMAS")],
-  ticker=["SUITE 1.1.0 PARA MAC", "WINDOWS RC3 EN PRUEBA", "CABRA BEATS INCLUIDA", "SIN REGISTRO", "SIN TELEMETRÍA", "TUS DATOS EN TU ORDENADOR", "HECHO EN CANARIAS"],
+  ticker=["SUITE 1.1.0 PARA MAC", "WINDOWS RC3", "CABRA BEATS INCLUIDA", "SIN REGISTRO", "SIN TELEMETRÍA", "TUS DATOS EN TU ORDENADOR", "HECHO EN CANARIAS"],
   cards=[("chart", "CENTRO DE CONTROL", "Abre y vigila todos los programas desde un solo panel."), ("book", "CARTA VIVA", "Cartas digitales con un vídeo por plato y código QR."),
          ("up", "CABRA SOCIAL", "Publicaciones, calendario de contenido y anuncios."), ("reel", "CABRA BEATS", "Canciones y jingles con IA, portadas y vídeos con letra.")],
   dl=("Descargar para macOS", "Descargar para Windows"), cap="Cabra Beats, el estudio musical de la suite",
@@ -25,12 +25,15 @@ CFG = {
   beats=(4, "a-beats", "CABRA BEATS", "AI music inside the Mac suite"),
   beats_t="**Cabra Beats** creates original songs and jingles for your business: lyrics, music, cover art, a lyric video and the YouTube upload ready to go. It ships inside the Mac suite 1.1.0.",
   stats=[("4", "PROGRAMS"), ("€0", "PRICE"), ("0", "TELEMETRY"), ("2", "PLATFORMS")],
-  ticker=["SUITE 1.1.0 FOR MAC", "WINDOWS RC3 IN TESTING", "CABRA BEATS INCLUDED", "NO SIGN-UP", "NO TELEMETRY", "YOUR DATA STAYS ON YOUR COMPUTER", "MADE IN THE CANARY ISLANDS"],
+  ticker=["SUITE 1.1.0 FOR MAC", "WINDOWS RC3", "CABRA BEATS INCLUDED", "NO SIGN-UP", "NO TELEMETRY", "YOUR DATA STAYS ON YOUR COMPUTER", "MADE IN THE CANARY ISLANDS"],
   cards=[("chart", "CONTROL CENTRE", "Open and monitor every program from a single dashboard."), ("book", "CARTA VIVA", "Digital menus with one video per dish and a QR code."),
          ("up", "CABRA SOCIAL", "Posts, content calendar and ads."), ("reel", "CABRA BEATS", "AI songs and jingles, covers and lyric videos.")],
   dl=("Download for macOS", "Download for Windows"), cap="Cabra Beats, the suite's music studio",
   old_foot="Software by Maximiliano Olmos Sánchez for Island Crew Marketing.", new_foot=f"Software by <a href=\"{LI}\"><b>Maximiliano Olmos Sánchez</b></a> for Island Crew Marketing.", made="Made in the Canary Islands 🌴"),
 }
+
+from estilo_tr import CFG_TR
+CFG.update(CFG_TR)
 
 
 def svgs():

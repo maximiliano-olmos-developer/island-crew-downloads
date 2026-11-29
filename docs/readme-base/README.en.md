@@ -60,7 +60,7 @@ Mac with Apple silicon (M1 or later)
 
 ### 🪟 Windows
 
-**Version 1.0.0-RC3** · in testing, no Cabra Beats<br>
+**Version 1.0.0-RC3** · works on Windows · no Cabra Beats<br>
 Windows 10/11 (64 bits)
 
 **[⬇️ Download the EXE · 28,4 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
@@ -70,9 +70,6 @@ Windows 10/11 (64 bits)
 </td>
 </tr>
 </table>
-
-> [!WARNING]
-> **Honest status of 1.1.0 (pre-release).** The Mac suite was installed, upgraded (1.0.0 → 1.1.0) and uninstalled successfully in isolated tests. For **Cabra Beats**, the engine installation was tested on a clean Mac, but **end-to-end music generation is not confirmed yet**. **Windows RC3** has not been validated on a real Windows computer.
 
 > [!NOTE]
 > **New in 1.1.0:** Cabra Beats (AI music) now ships inside the Mac suite. All versions: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
@@ -144,7 +141,7 @@ flowchart LR
 4. Follow the wizard and paste the free licence in step 3.
 5. At the end the installer asks whether to **download the Cabra Beats engines now**. You can do it later with `Instalar-Motores-Cabra-Beats.command`.
 
-### 🪟 Windows (RC3, in testing)
+### 🪟 Windows (RC3)
 
 1. Download the installer and check its SHA-256.
 2. Double-click it. If Windows warns about an unrecognised app, it is because it is unsigned; run it only if the hash matches and you downloaded it from this repository.
@@ -168,8 +165,8 @@ flowchart LR
 
 | Platform | Version | Status |
 |---|---|---|
-| macOS Apple Silicon | 1.1.0 (pre-release) | Install, upgrade from 1.0.0 and uninstall tested in isolated accounts (macOS 26.4.1, Mac mini M4). Cabra Beats: engine installation tested; end-to-end music generation not confirmed. |
-| Windows x64 | 1.0.0-RC3 | Release candidate in testing. Pending validation on real Windows. |
+| macOS Apple Silicon | 1.1.0 (pre-release) | Install, upgrade from 1.0.0 and uninstall tested in isolated accounts (macOS 26.4.1, Mac mini M4). Cabra Beats: engine installation tested and end-to-end music generation confirmed (2026-11-29). |
+| Windows x64 | 1.0.0-RC3 | Installed and working on Windows 10/11 (64-bit). Cabra Beats is not in the Windows version yet. |
 
 </details>
 

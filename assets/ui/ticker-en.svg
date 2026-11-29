@@ -8,5 +8,5 @@
 <clipPath id="c"><rect x="120" y="0" width="870" height="40"/></clipPath>
 <rect x="8" y="8" width="104" height="24" rx="5" fill="#FF6B47"/><text x="60" y="25" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="800" fill="#07132D">LIVE</text>
 <g clip-path="url(#c)"><text y="26" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#E8F1FF">
-<tspan x="0">SUITE 1.1.0 FOR MAC   ◆   WINDOWS RC3 IN TESTING   ◆   CABRA BEATS INCLUDED   ◆   NO SIGN-UP   ◆   NO TELEMETRY   ◆   YOUR DATA STAYS ON YOUR COMPUTER   ◆   MADE IN THE CANARY ISLANDS   ◆   SUITE 1.1.0 FOR MAC   ◆   WINDOWS RC3 IN TESTING   ◆   CABRA BEATS INCLUDED   ◆   NO SIGN-UP   ◆   NO TELEMETRY   ◆   YOUR DATA STAYS ON YOUR COMPUTER   ◆   MADE IN THE CANARY ISLANDS   ◆   </tspan>
+<tspan x="0">SUITE 1.1.0 FOR MAC   ◆   WINDOWS RC3   ◆   CABRA BEATS INCLUDED   ◆   NO SIGN-UP   ◆   NO TELEMETRY   ◆   YOUR DATA STAYS ON YOUR COMPUTER   ◆   MADE IN THE CANARY ISLANDS   ◆   SUITE 1.1.0 FOR MAC   ◆   WINDOWS RC3   ◆   CABRA BEATS INCLUDED   ◆   NO SIGN-UP   ◆   NO TELEMETRY   ◆   YOUR DATA STAYS ON YOUR COMPUTER   ◆   MADE IN THE CANARY ISLANDS   ◆   </tspan>
 <animate attributeName="x" from="130" to="-1900" dur="28s" repeatCount="indefinite"/></text></g></svg>

@@ -1,0 +1,61 @@
+# Configuración del estilo para los README completos en DE · PT · ZH · PL · RU. La carga estilo_readme.py.
+LI = "https://www.linkedin.com/in/maximiliano-olmos-sanchez/"
+B = "assets/island-crew-suite-banner-en.png"
+
+
+def foot(txt, lic):
+    return dict(old_foot=f"{txt} {lic}", new_foot=f'{txt.replace("Maximiliano Olmos Sánchez", f"<a href=\"{LI}\"><b>Maximiliano Olmos Sánchez</b></a>")} {lic}')
+
+
+CFG_TR = {
+"de": dict(file="README.de.md", banner=B, nav=[("download", "HERUNTERLADEN", "#a-download"), ("steps", "3 SCHRITTE", "#a-steps"), ("included", "INHALT", "#a-included"), ("beats", "CABRA BEATS", "#a-beats"), ("faq", "FAQ", "docs/FAQ.md")],
+  heads={"Herunterladen": (1, "a-download", "HERUNTERLADEN", "macOS 1.1.0 · Windows RC3"), "In 3 Schritten starten": (2, "a-steps", "IN 3 SCHRITTEN STARTEN", "herunterladen, installieren, kostenlose Lizenz einfügen"), "Was enthalten ist": (3, "a-included", "WAS ENTHALTEN IST", "vier Programme, eine Steuerzentrale")},
+  beats=(4, "a-beats", "CABRA BEATS", "KI-Musik in der Mac-Suite"),
+  beats_t="**Cabra Beats** erstellt originale Songs und Jingles für deinen Betrieb: Text, Musik, Cover, ein Lyric-Video und den fertig vorbereiteten YouTube-Upload. Es ist in der Mac-Suite 1.1.0 enthalten.",
+  stats=[("4", "PROGRAMME"), ("0 €", "PREIS"), ("0", "TELEMETRIE"), ("2", "SYSTEME")],
+  ticker=["SUITE 1.1.0 FÜR MAC", "WINDOWS RC3", "MIT CABRA BEATS", "OHNE REGISTRIERUNG", "OHNE TELEMETRIE", "DEINE DATEN AUF DEINEM COMPUTER", "MADE IN DEN KANAREN"],
+  cards=[("chart", "STEUERZENTRALE", "Öffne und überwache alle Programme von einem einzigen Panel aus."), ("book", "CARTA VIVA", "Digitale Speisekarten mit einem Video pro Gericht und QR-Code."),
+         ("up", "CABRA SOCIAL", "Beiträge, Content-Kalender und Anzeigen."), ("reel", "CABRA BEATS", "KI-Songs und Jingles, Cover und Lyric-Videos.")],
+  dl=("Für macOS herunterladen", "Für Windows herunterladen"), cap="Cabra Beats, das Musikstudio der Suite", made="Made in den Kanaren 🌴",
+  **foot("Software von Maximiliano Olmos Sánchez für Island Crew Marketing.", "Alle Rechte vorbehalten; die freie Nutzung wird über die kostenlose Lizenz gewährt.")),
+"pt": dict(file="README.pt.md", banner=B, nav=[("download", "DESCARREGAR", "#a-download"), ("steps", "3 PASSOS", "#a-steps"), ("included", "O QUE INCLUI", "#a-included"), ("beats", "CABRA BEATS", "#a-beats"), ("faq", "FAQ", "docs/FAQ.md")],
+  heads={"Descarregar": (1, "a-download", "DESCARREGAR", "macOS 1.1.0 · Windows RC3"), "Começa em 3 passos": (2, "a-steps", "COMEÇA EM 3 PASSOS", "descarrega, instala e cola a licença gratuita"), "O que inclui": (3, "a-included", "O QUE INCLUI", "quatro programas, um centro de controlo")},
+  beats=(4, "a-beats", "CABRA BEATS", "música com IA dentro da suite para Mac"),
+  beats_t="O **Cabra Beats** cria canções e jingles originais para o teu negócio: letra, música, capa, vídeo com a letra e a subida ao YouTube preparada. Vem dentro da suite 1.1.0 para Mac.",
+  stats=[("4", "PROGRAMAS"), ("0 €", "PREÇO"), ("0", "TELEMETRIA"), ("2", "SISTEMAS")],
+  ticker=["SUITE 1.1.0 PARA MAC", "WINDOWS RC3", "CABRA BEATS INCLUÍDO", "SEM REGISTO", "SEM TELEMETRIA", "OS TEUS DADOS NO TEU COMPUTADOR", "FEITO NAS CANÁRIAS"],
+  cards=[("chart", "CENTRO DE CONTROLO", "Abre e vigia todos os programas a partir de um só painel."), ("book", "CARTA VIVA", "Cartas digitais com um vídeo por prato e código QR."),
+         ("up", "CABRA SOCIAL", "Publicações, calendário de conteúdos e anúncios."), ("reel", "CABRA BEATS", "Canções e jingles com IA, capas e vídeos com letra.")],
+  dl=("Descarregar para macOS", "Descarregar para Windows"), cap="Cabra Beats, o estúdio musical da suite", made="Feito nas Ilhas Canárias 🌴",
+  **foot("Software de Maximiliano Olmos Sánchez para a Island Crew Marketing.", "Todos os direitos reservados; o uso gratuito é concedido através da licença gratuita.")),
+"zh": dict(file="README.zh.md", banner=B, nav=[("download", "下载", "#a-download"), ("steps", "三步开始", "#a-steps"), ("included", "包含内容", "#a-included"), ("beats", "CABRA BEATS", "#a-beats"), ("faq", "常见问题", "docs/FAQ.md")],
+  heads={"下载": (1, "a-download", "下载", "macOS 1.1.0 · Windows RC3"), "三步开始": (2, "a-steps", "三步开始", "下载、安装并粘贴免费许可证"), "包含内容": (3, "a-included", "包含内容", "四个程序，一个控制中心")},
+  beats=(4, "a-beats", "CABRA BEATS", "Mac 套件中的 AI 音乐"),
+  beats_t="**Cabra Beats** 为你的生意创作原创歌曲和广告曲：歌词、音乐、封面、歌词视频，以及准备好的 YouTube 上传。它已包含在 Mac 套件 1.1.0 中。",
+  stats=[("4", "个程序"), ("0 €", "价格"), ("0", "遥测"), ("2", "个系统")],
+  ticker=["MAC 版套件 1.1.0", "WINDOWS RC3", "内含 CABRA BEATS", "无需注册", "无遥测", "数据留在你的电脑上", "产自加那利群岛"],
+  cards=[("chart", "控制中心", "在一个面板中打开并监控所有程序。"), ("book", "CARTA VIVA", "每道菜一段视频并附二维码的数字菜单。"),
+         ("up", "CABRA SOCIAL", "帖子、内容日历和广告。"), ("reel", "CABRA BEATS", "AI 歌曲与广告曲、封面和歌词视频。")],
+  dl=("下载 macOS 版", "下载 Windows 版"), cap="Cabra Beats，套件中的音乐工作室", made="产自加那利群岛 🌴",
+  **foot("Maximiliano Olmos Sánchez 为 Island Crew Marketing 开发的软件。", "保留所有权利；通过免费许可证授予免费使用权。")),
+"pl": dict(file="README.pl.md", banner=B, nav=[("download", "POBIERZ", "#a-download"), ("steps", "3 KROKI", "#a-steps"), ("included", "CO ZAWIERA", "#a-included"), ("beats", "CABRA BEATS", "#a-beats"), ("faq", "FAQ", "docs/FAQ.md")],
+  heads={"Pobierz": (1, "a-download", "POBIERZ", "macOS 1.1.0 · Windows RC3"), "Zacznij w 3 krokach": (2, "a-steps", "ZACZNIJ W 3 KROKACH", "pobierz, zainstaluj i wklej darmową licencję"), "Co zawiera": (3, "a-included", "CO ZAWIERA", "cztery programy, jedno centrum sterowania")},
+  beats=(4, "a-beats", "CABRA BEATS", "muzyka AI w pakiecie na Maca"),
+  beats_t="**Cabra Beats** tworzy oryginalne piosenki i dżingle dla twojego biznesu: tekst, muzykę, okładkę, film z tekstem i gotową publikację na YouTube. Jest w pakiecie 1.1.0 na Maca.",
+  stats=[("4", "PROGRAMY"), ("0 €", "CENA"), ("0", "TELEMETRIA"), ("2", "SYSTEMY")],
+  ticker=["PAKIET 1.1.0 NA MACA", "WINDOWS RC3", "Z CABRA BEATS", "BEZ REJESTRACJI", "BEZ TELEMETRII", "TWOJE DANE NA TWOIM KOMPUTERZE", "STWORZONE NA KANARACH"],
+  cards=[("chart", "CENTRUM STEROWANIA", "Otwieraj i nadzoruj wszystkie programy z jednego panelu."), ("book", "CARTA VIVA", "Cyfrowe menu z filmem do każdego dania i kodem QR."),
+         ("up", "CABRA SOCIAL", "Posty, kalendarz treści i reklamy."), ("reel", "CABRA BEATS", "Piosenki i dżingle AI, okładki i filmy z tekstem.")],
+  dl=("Pobierz na macOS", "Pobierz na Windows"), cap="Cabra Beats, studio muzyczne pakietu", made="Stworzone na Wyspach Kanaryjskich 🌴",
+  **foot("Oprogramowanie autorstwa Maximiliano Olmos Sánchez dla Island Crew Marketing.", "Wszelkie prawa zastrzeżone; bezpłatne użytkowanie zapewnia darmowa licencja.")),
+"ru": dict(file="README.ru.md", banner=B, nav=[("download", "СКАЧАТЬ", "#a-download"), ("steps", "3 ШАГА", "#a-steps"), ("included", "ЧТО ВХОДИТ", "#a-included"), ("beats", "CABRA BEATS", "#a-beats"), ("faq", "FAQ", "docs/FAQ.md")],
+  heads={"Скачать": (1, "a-download", "СКАЧАТЬ", "macOS 1.1.0 · Windows RC3"), "Начни за 3 шага": (2, "a-steps", "НАЧНИ ЗА 3 ШАГА", "скачай, установи и вставь бесплатную лицензию"), "Что входит": (3, "a-included", "ЧТО ВХОДИТ", "четыре программы, один центр управления")},
+  beats=(4, "a-beats", "CABRA BEATS", "ИИ-музыка в пакете для Mac"),
+  beats_t="**Cabra Beats** создаёт оригинальные песни и джинглы для твоего бизнеса: текст, музыку, обложку, видео с текстом и готовую загрузку на YouTube. Входит в пакет 1.1.0 для Mac.",
+  stats=[("4", "ПРОГРАММЫ"), ("0 €", "ЦЕНА"), ("0", "ТЕЛЕМЕТРИЯ"), ("2", "СИСТЕМЫ")],
+  ticker=["ПАКЕТ 1.1.0 ДЛЯ MAC", "WINDOWS RC3", "С CABRA BEATS", "БЕЗ РЕГИСТРАЦИИ", "БЕЗ ТЕЛЕМЕТРИИ", "ТВОИ ДАННЫЕ НА ТВОЁМ КОМПЬЮТЕРЕ", "СДЕЛАНО НА КАНАРАХ"],
+  cards=[("chart", "ЦЕНТР УПРАВЛЕНИЯ", "Открывай все программы и следи за ними из одной панели."), ("book", "CARTA VIVA", "Цифровые меню с видео для каждого блюда и QR-кодом."),
+         ("up", "CABRA SOCIAL", "Публикации, контент-календарь и реклама."), ("reel", "CABRA BEATS", "ИИ-песни и джинглы, обложки и видео с текстом.")],
+  dl=("Скачать для macOS", "Скачать для Windows"), cap="Cabra Beats, музыкальная студия пакета", made="Сделано на Канарских островах 🌴",
+  **foot("Программа от Maximiliano Olmos Sánchez для Island Crew Marketing.", "Все права защищены; бесплатное использование предоставляется по бесплатной лицензии.")),
+}

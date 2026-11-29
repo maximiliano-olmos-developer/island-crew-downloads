@@ -98,7 +98,7 @@ R["cabrasbeat"] = dict(title=["CABRA BEATS"], files={"es": "README.md", "en": "R
             b=["Рифмованные тексты, которые никогда не повторяются", "Песни и джинглы точно в выбранном стиле, голосе и акценте", "Уникальная обложка для каждой песни", "Кинематографичный клип с текстом в такт", "Загрузка на YouTube с карточкой и защитой от дублей"]),
  })
 
-R["island-crew-downloads"] = dict(title=["ISLAND CREW", "SUITE"], files={"es": "README.md", "en": "README.en.md"}, ui="assets/ui", anim="assets/video.webp",
+R["island-crew-downloads"] = dict(title=["ISLAND CREW", "SUITE"], files={"es": "README.md", "en": "README.en.md", "de": "README.de.md", "pt": "README.pt.md", "zh": "README.zh.md", "pl": "README.pl.md", "ru": "README.ru.md"}, ui="assets/ui", anim="assets/video.webp",
  imgs=["assets/island-crew-suite-banner.png", "assets/cabra-beats-hero.jpg", "assets/screenshots/carta-viva.png", "assets/screenshots/cabra-beats.png", "assets/screenshots/publicaciones.png"],
  banner_re=r'<img src="assets/island-crew-suite-banner(-en)?\.png"[^>]*>',
  links=[("⬇️ macOS 1.1.0", "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"), ("⬇️ Windows RC3", "https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe")],
