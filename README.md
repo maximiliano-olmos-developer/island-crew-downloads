@@ -1,44 +1,25 @@
-<p align="right"><b>🇪🇸 Español</b> &nbsp;|&nbsp; <a href="README.en.md">🇬🇧 English</a></p>
+<div align="center">
 
-<p align="center">
-  <img src="assets/island-crew-suite-banner.png" alt="Island Crew Suite" width="100%">
-</p>
+<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-00D9FF?style=flat-square&labelColor=07132D" alt="Espa%C3%B1ol"></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-161B22?style=flat-square&labelColor=07132D" alt="English"></a></p>
 
-<h1 align="center">ISLAND CREW SUITE</h1>
+<img src="assets/island-crew-suite-banner.png" alt="Island Crew Suite" width="100%">
 
-<p align="center"><b>Your island. Your workflow. Your crew.</b></p>
+<a href="#a-descargar"><img src="assets/ui/nav-es-descargar.svg" alt="DESCARGAR" height="44"></a> <a href="#a-pasos"><img src="assets/ui/nav-es-pasos.svg" alt="3 PASOS" height="44"></a> <a href="#a-incluye"><img src="assets/ui/nav-es-incluye.svg" alt="QUÉ INCLUYE" height="44"></a> <a href="#a-beats"><img src="assets/ui/nav-es-beats.svg" alt="CABRA BEATS" height="44"></a> <a href="docs/FAQ.md"><img src="assets/ui/nav-es-faq.svg" alt="FAQ" height="44"></a>
 
-<p align="center">
+<h3>Your island. Your workflow. Your crew.</h3>
+
 Tu centro de control para cartas, publicaciones, anuncios y música con IA. Todo en un solo lugar, en tu propio ordenador.
-</p>
 
-<p align="center">
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/Descargar_para_macOS-1.1.0-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="macOS"></a>
-  &nbsp;
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/Descargar_para_Windows-RC3_en_prueba-F5B84A?style=for-the-badge&logo=windows&logoColor=black" alt="Windows"></a>
-</p>
+<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip"><img src="https://img.shields.io/badge/Descargar%20para%20macOS-1.1.0-00D9FF?style=for-the-badge&labelColor=07132D&logo=apple&logoColor=white" alt="macOS"></a>&nbsp;<a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe"><img src="https://img.shields.io/badge/Descargar%20para%20Windows-RC3-FFB52E?style=for-the-badge&labelColor=07132D" alt="Windows"></a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/versión-1.1.0-1F3A93?style=flat-square" alt="1.1.0">
-  <img src="https://img.shields.io/badge/macOS-Apple_Silicon-0A84FF?style=flat-square&logo=apple&logoColor=white" alt="macOS">
-  <img src="https://img.shields.io/badge/Windows-10%2F11_(RC3)-F5B84A?style=flat-square&logo=windows&logoColor=black" alt="Windows">
-  <img src="https://img.shields.io/badge/gratis-100%25-2EA44F?style=flat-square" alt="free">
-  <img src="https://img.shields.io/badge/sin_telemetría-✔-2EA44F?style=flat-square" alt="no telemetry">
-  <img src="https://img.shields.io/github/downloads/MAXIMILIANOGROSS/island-crew-downloads/total?style=flat-square&color=E8A317&label=descargas" alt="downloads">
-  <img src="https://img.shields.io/github/last-commit/MAXIMILIANOGROSS/island-crew-downloads?style=flat-square&color=8E44AD&label=actualizado" alt="updated">
-</p>
+<img src="assets/ui/ticker-es.svg" alt="status" width="100%">
+<img src="assets/ui/pulse.svg" alt="" width="100%">
 
-<p align="center">
-  <a href="#descargar"><b>Descargar</b></a> ·
-  <a href="#empieza-en-3-pasos">3 pasos</a> ·
-  <a href="#qué-incluye">Qué incluye</a> ·
-  <a href="docs/CABRA-BEATS.md">Cabra Beats</a> ·
-  <a href="docs/FAQ.md">FAQ</a> ·
-  <a href="docs/SOPORTE.md">Soporte</a> ·
-  <a href="https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases">Releases</a>
-</p>
+</div>
 
----
+<a id="a-descargar"></a>
+
+<img src="assets/ui/section-es-1.svg" alt="DESCARGAR" width="100%">
 
 ## Descargar
 
@@ -77,7 +58,11 @@ Windows 10/11 (64 bits)
 > [!NOTE]
 > **Novedad 1.1.0:** Cabra Beats (música con IA) viene ya dentro de la suite de Mac. Todas las versiones: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
 
----
+<img src="assets/ui/pulse.svg" alt="" width="100%">
+
+<a id="a-pasos"></a>
+
+<img src="assets/ui/section-es-2.svg" alt="EMPIEZA EN 3 PASOS" width="100%">
 
 ## Empieza en 3 pasos
 
@@ -88,7 +73,11 @@ Windows 10/11 (64 bits)
 > [!TIP]
 > En Mac, al final el instalador te ofrece descargar los motores de Cabra Beats (unos 20 GB). Puedes dejarlo para después. Más detalle abajo, en «Instalación».
 
----
+<img src="assets/ui/pulse.svg" alt="" width="100%">
+
+<a id="a-incluye"></a>
+
+<img src="assets/ui/section-es-3.svg" alt="QUÉ INCLUYE" width="100%">
 
 ## Qué incluye
 
@@ -110,7 +99,24 @@ flowchart LR
 | 📣 | **Cabra Social** | Publicaciones, calendario de contenido y anuncios. |
 | 🎵 | **Cabra Beats** | Música con IA: canciones y jingles, portadas, vídeos con la letra y preparación de la subida a YouTube. **Incluida en la versión de Mac 1.1.0.** |
 
----
+<table>
+<tr><td width="50%"><img src="assets/ui/feature-es-1.svg" width="100%"></td><td width="50%"><img src="assets/ui/feature-es-2.svg" width="100%"></td></tr>
+<tr><td width="50%"><img src="assets/ui/feature-es-3.svg" width="100%"></td><td width="50%"><img src="assets/ui/feature-es-4.svg" width="100%"></td></tr>
+</table>
+
+<img src="assets/ui/stats-es.svg" alt="stats" width="100%">
+
+<a id="a-beats"></a>
+
+<img src="assets/ui/section-es-4.svg" alt="CABRA BEATS" width="100%">
+
+## 🎵 Cabra Beats
+
+<div align="center"><img src="assets/cabra-beats-hero.jpg" alt="Cabra Beats" width="100%"><br><sub>Cabra Beats, el estudio musical de la suite</sub></div>
+
+**Cabra Beats** crea canciones y jingles originales para tu negocio: letra, música, portada, vídeo con la letra y la subida a YouTube preparada. Viene dentro de la suite de Mac 1.1.0.
+
+<img src="assets/ui/pulse.svg" alt="" width="100%">
 
 <p align="center">
   <b>🆓 Gratis</b> &nbsp;·&nbsp; <b>🚫 Sin registro</b> &nbsp;·&nbsp; <b>🔒 Sin telemetría</b> &nbsp;·&nbsp; <b>💻 Tus datos no salen de tu ordenador</b>
@@ -216,6 +222,13 @@ Consulta primero la documentación y las preguntas frecuentes. Si sigues con el 
 </details>
 
 <p align="center">
-  Software de Maximiliano Olmos Sánchez para Island Crew Marketing. Todos los derechos reservados; el uso gratuito se concede mediante la licencia libre.<br>
+  Software de <a href="https://www.linkedin.com/in/maximiliano-olmos-sanchez/"><b>Maximiliano Olmos Sánchez</b></a> para Island Crew Marketing. Todos los derechos reservados; el uso gratuito se concede mediante la licencia libre.<br>
   <a href="README.en.md"><i>Read this page in English</i></a>
 </p>
+
+<div align="center">
+
+<img src="website/img/favicon.png" width="72" alt="Island Crew"><br>
+<b>Hecho en Canarias 🌴</b>
+
+</div>
