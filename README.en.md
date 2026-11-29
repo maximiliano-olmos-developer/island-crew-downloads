@@ -1,8 +1,8 @@
 <div align="center">
 
-<p>🌐 <a href="README.md"><img src="https://img.shields.io/badge/Espa%C3%B1ol-161B22?style=flat-square&labelColor=07132D" alt="Espa%C3%B1ol"></a> <a href="README.en.md"><img src="https://img.shields.io/badge/English-00D9FF?style=flat-square&labelColor=07132D" alt="English"></a></p>
+<p><a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-00D9FF?style=for-the-badge&labelColor=07132D" alt="English"></a> <a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%AA%F0%9F%87%B8%20Espa%C3%B1ol-161B22?style=for-the-badge&labelColor=07132D" alt="Español"></a> <a href="README.de.md"><img src="https://img.shields.io/badge/%F0%9F%87%A9%F0%9F%87%AA%20Deutsch-161B22?style=for-the-badge&labelColor=07132D" alt="Deutsch"></a> <a href="README.pt.md"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B9%20Portugu%C3%AAs-161B22?style=for-the-badge&labelColor=07132D" alt="Português"></a> <a href="README.zh.md"><img src="https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3%20%E4%B8%AD%E6%96%87-161B22?style=for-the-badge&labelColor=07132D" alt="中文"></a> <a href="README.pl.md"><img src="https://img.shields.io/badge/%F0%9F%87%B5%F0%9F%87%B1%20Polski-161B22?style=for-the-badge&labelColor=07132D" alt="Polski"></a> <a href="README.ru.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-161B22?style=for-the-badge&labelColor=07132D" alt="Русский"></a></p>
 
-<img src="assets/island-crew-suite-banner-en.png" alt="Island Crew Suite" width="100%">
+<img src="assets/ui/hero-en.svg" alt="ISLAND CREW SUITE" width="100%">
 
 <a href="#a-download"><img src="assets/ui/nav-en-download.svg" alt="DOWNLOAD" height="44"></a> <a href="#a-steps"><img src="assets/ui/nav-en-steps.svg" alt="3 STEPS" height="44"></a> <a href="#a-included"><img src="assets/ui/nav-en-included.svg" alt="WHAT'S INCLUDED" height="44"></a> <a href="#a-beats"><img src="assets/ui/nav-en-beats.svg" alt="CABRA BEATS" height="44"></a> <a href="docs/FAQ.md"><img src="assets/ui/nav-en-faq.svg" alt="FAQ" height="44"></a>
 
