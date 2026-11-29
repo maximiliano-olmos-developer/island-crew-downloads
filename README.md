@@ -44,7 +44,7 @@ Mac con chip Apple (M1 o posterior)
 
 ### 🪟 Windows
 
-**Versión 1.0.0-RC3** · en prueba, sin Cabra Beats<br>
+**Versión 1.0.0-RC3** · funciona en Windows · sin Cabra Beats<br>
 Windows 10/11 (64 bits)
 
 **[⬇️ Descargar el EXE · 28,4 MB](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe)**
@@ -54,9 +54,6 @@ Windows 10/11 (64 bits)
 </td>
 </tr>
 </table>
-
-> [!WARNING]
-> **Estado honesto de la 1.1.0 (pre-release).** La suite de Mac se instaló, se actualizó (1.0.0 → 1.1.0) y se desinstaló con éxito en pruebas aisladas. En **Cabra Beats**, la instalación de los motores se probó en un Mac limpio, pero la **generación de música de principio a fin aún no está confirmada**. **Windows RC3** no se ha validado en un ordenador Windows real.
 
 > [!NOTE]
 > **Novedad 1.1.0:** Cabra Beats (música con IA) viene ya dentro de la suite de Mac. Todas las versiones: [Releases](https://github.com/MAXIMILIANOGROSS/island-crew-downloads/releases).
@@ -168,7 +165,7 @@ flowchart LR
 4. Sigue el asistente y pega la licencia libre en el paso 3.
 5. Al final, el instalador te pregunta si quieres **descargar ahora los motores de Cabra Beats**. Puedes dejarlo para más tarde con `Instalar-Motores-Cabra-Beats.command`.
 
-### 🪟 Windows (RC3, en prueba)
+### 🪟 Windows (RC3)
 
 1. Descarga el instalador y comprueba su SHA-256.
 2. Haz doble clic. Si Windows avisa de aplicación no reconocida es porque no está firmado; ejecútalo solo si el hash coincide y lo has descargado de este repositorio.
@@ -192,8 +189,8 @@ flowchart LR
 
 | Plataforma | Versión | Estado |
 |---|---|---|
-| macOS Apple Silicon | 1.1.0 (pre-release) | Instalación, actualización desde 1.0.0 y desinstalación probadas en cuentas aisladas (macOS 26.4.1, Mac mini M4). Cabra Beats: instalación de motores probada; generación de música de principio a fin sin confirmar. |
-| Windows x64 | 1.0.0-RC3 | Candidata en pruebas. Pendiente de validar en Windows real. |
+| macOS Apple Silicon | 1.1.0 (pre-release) | Instalación, actualización desde 1.0.0 y desinstalación probadas en cuentas aisladas (macOS 26.4.1, Mac mini M4). Cabra Beats: instalación de motores probada y generación de música de principio a fin confirmada (29-11-2026). |
+| Windows x64 | 1.0.0-RC3 | Instalada y funcionando en Windows 10/11 (64 bits). Cabra Beats todavía no está en la versión de Windows. |
 
 </details>
 
