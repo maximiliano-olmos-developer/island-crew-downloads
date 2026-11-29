@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-ru.svg" alt="ISLAND CREW SUITE" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
-
 <h3>Твой центр управления меню, постами, рекламой и ИИ-музыкой на твоём компьютере.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Cabra Social: посты, контент-календарь и реклама
 - Cabra Beats: ИИ-песни, джинглы, обложки и видео с текстом
 - Бесплатно, без регистрации и телеметрии
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
 
 ## 🔗 Ссылки

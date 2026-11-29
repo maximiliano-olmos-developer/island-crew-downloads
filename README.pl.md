@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-pl.svg" alt="ISLAND CREW SUITE" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
-
 <h3>Twoje centrum sterowania menu, postami, reklamami i muzyką AI na twoim komputerze.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Cabra Social: posty, kalendarz treści i reklamy
 - Cabra Beats: piosenki AI, dżingle, okładki i teledyski z tekstem
 - Za darmo, bez rejestracji i bez telemetrii
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
 
 ## 🔗 Linki

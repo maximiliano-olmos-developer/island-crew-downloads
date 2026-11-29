@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-zh.svg" alt="ISLAND CREW SUITE" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
-
 <h3>在你自己的电脑上管理菜单、帖子、广告和 AI 音乐的控制中心。</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Cabra Social：帖子、内容日历与广告
 - Cabra Beats：AI 歌曲、广告歌、封面与歌词视频
 - 免费、无需注册、无遥测
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
 
 ## 🔗 链接

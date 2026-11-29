@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-es.svg" alt="ISLAND CREW SUITE" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
-
 <a href="#a-descargar"><img src="assets/ui/nav-es-descargar.svg" alt="DESCARGAR" height="44"></a> <a href="#a-pasos"><img src="assets/ui/nav-es-pasos.svg" alt="3 PASOS" height="44"></a> <a href="#a-incluye"><img src="assets/ui/nav-es-incluye.svg" alt="QUÉ INCLUYE" height="44"></a> <a href="#a-beats"><img src="assets/ui/nav-es-beats.svg" alt="CABRA BEATS" height="44"></a> <a href="docs/FAQ.md"><img src="assets/ui/nav-es-faq.svg" alt="FAQ" height="44"></a>
 
 <h3>Your island. Your workflow. Your crew.</h3>
@@ -76,6 +74,8 @@ Windows 10/11 (64 bits)
 > En Mac, al final el instalador te ofrece descargar los motores de Cabra Beats (unos 20 GB). Puedes dejarlo para después. Más detalle abajo, en «Instalación».
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
 <a id="a-incluye"></a>
 

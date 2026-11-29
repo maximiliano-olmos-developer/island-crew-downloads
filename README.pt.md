@@ -4,8 +4,6 @@
 
 <img src="assets/ui/hero-pt.svg" alt="ISLAND CREW SUITE" width="100%">
 
-<img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%">
-
 <h3>O teu centro de controlo para menus, publicações, anúncios e música com IA, no teu próprio computador.</h3>
 
 <img src="assets/ui/pulse.svg" alt="" width="100%">
@@ -20,6 +18,9 @@
 - Cabra Social: publicações, calendário e anúncios
 - Cabra Beats: canções, jingles, capas e vídeos com letra
 - Grátis, sem registo e sem telemetria
+
+
+<div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
 
 ## 🔗 Links
