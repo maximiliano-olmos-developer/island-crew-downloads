@@ -77,6 +77,19 @@ Windows 10/11 (64 bits)
 
 <div align="center"><img src="assets/video.webp" alt="ISLAND CREW SUITE" width="100%"></div>
 
+<!-- crew:inicio -->
+
+## 🐐 The Crew
+
+<p align="center"><i>The Island Crew goats, behind the bar</i></p>
+
+<table>
+<tr><td width="33%" align="center"><img src="assets/crew/cabra-curriculums.jpg" alt="Reviewing CVs" width="100%"><br><sub><b>Reviewing CVs</b></sub></td><td width="33%" align="center"><img src="assets/crew/cabra-presenta.jpg" alt="Island Crew introduces itself" width="100%"><br><sub><b>Island Crew introduces itself</b></sub></td><td width="33%" align="center"><img src="assets/crew/cabra-encargada.jpg" alt="The venue manager" width="100%"><br><sub><b>The venue manager</b></sub></td></tr>
+</table>
+
+<!-- crew:fin -->
+
+
 <a id="a-included"></a>
 
 <img src="assets/ui/section-en-3.svg" alt="WHAT'S INCLUDED" width="100%">
