@@ -32,7 +32,7 @@
 
 ### 🍎 macOS
 
-**Версия 1.1.0** · с Cabra Beats<br>
+**Версия 1.1.0 (стабильная)** · с Cabra Beats<br>
 Mac на чипе Apple (M1 или новее)
 
 **[⬇️ Скачать ZIP · 71,8 МБ](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
@@ -54,6 +54,9 @@ Windows 10/11 (64 бита)
 </td>
 </tr>
 </table>
+
+> [!IMPORTANT]
+> **Стабильная версия, готова к распространению.** На Mac (1.1.0) установка, обновление и удаление проверены, а Cabra Beats создаёт готовые песни от начала до конца. Версия для Windows (1.0.0-RC3) установлена и работает в Windows 10/11 (64 бита). Реальные требования и ограничения указаны ниже, в разделе «Статус по платформам».
 
 > [!NOTE]
 > **Новое в 1.1.0:** Cabra Beats (ИИ-музыка) теперь входит в пакет для Mac. Все версии: [Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases).
@@ -189,7 +192,7 @@ flowchart LR
 
 | Платформа | Версия | Статус |
 |---|---|---|
-| macOS Apple Silicon | 1.1.0 (предварительная) | Установка, обновление с 1.0.0 и удаление проверены в изолированных учётных записях (macOS 26.4.1, Mac mini M4). Cabra Beats: установка движков проверена, создание музыки от начала до конца подтверждено (29.11.2026). |
+| macOS Apple Silicon | 1.1.0 (стабильная) | Установка, обновление с 1.0.0 и удаление проверены в изолированных учётных записях (macOS 26.4.1, Mac mini M4). Cabra Beats: установка движков проверена, создание музыки от начала до конца подтверждено (29.11.2026). Повторно подтверждено 14.12.2026 готовой песней (текст, голос Gemini и сведение). |
 | Windows x64 | 1.0.0-RC3 | Установлена и работает в Windows 10/11 (64 бита). Cabra Beats пока нет в версии для Windows. |
 
 </details>
@@ -198,7 +201,7 @@ flowchart LR
 <summary><h2>Проверь загрузку (SHA-256)</h2></summary>
 
 ```
-macOS 1.1.0   4fd896474f551e4d3a17aee399469c67418753dd51bc92455971556d83fa5233
+macOS 1.1.0   c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
@@ -212,7 +215,7 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 | Версия | Примечание | SHA-256 |
 |---|---|---|
 | [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Без Cabra Beats. Заменена версией 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (отдельно)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `36203aec3baa211f…` |
+| [Cabra Beats 1.0.0 (отдельно)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `af6eaaf39226fa03…` |
 
 </details>
 

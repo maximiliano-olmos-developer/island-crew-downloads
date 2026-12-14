@@ -1,5 +1,7 @@
 # Hoja de registro de pruebas Windows — ISLAND-CREW-WINDOWS-1.0.0-RC3
-Candidata RC3. Instalador esperado: `6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24` (28429608 B), `IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe`. La RC2 queda sustituida.
+> Plantilla opcional para quien quiera registrar sus propias pruebas en Windows. El estado de la versión está en `ESTADO-VALIDACION-WINDOWS-RC3.md`.
+
+Versión RC3. Instalador esperado: `6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24` (28429608 B), `IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe`. La RC2 queda sustituida.
 
 **Regla:** ninguna fila se marca PASS sin evidencia real adjunta (captura, log o salida). Estados permitidos: WINDOWS PHYSICAL TEST PASS · MANUAL TEST PASS · FAIL · BLOCKED · NOT TESTED. Si se usa una VM, escribirlo en el entorno y no usar «PHYSICAL». Todo arranca en **NOT TESTED**. No firmar, publicar ni subir nada; no usar credenciales reales: en la prueba DPAPI solo el valor ficticio del propio script.
 Los scripts de `Validacion` no se han ejecutado nunca en Windows: pueden fallar; si fallan, anotar el error (resultado FAIL o BLOCKED, no ocultarlo).

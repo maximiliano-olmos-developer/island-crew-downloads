@@ -39,7 +39,7 @@ bash /ruta/a/Instalar-Motores-Cabra-Beats.command /Volumes/TuDisco/IslandCrewAI
 
 ## Estado y límites
 
-- La instalación completa de los motores se probó en un Mac limpio. **La generación de música de principio a fin todavía no está confirmada** (el Mac de pruebas se quedó sin espacio en el disco interno).
+- La instalación completa de los motores se probó en un Mac limpio y **la generación de música de principio a fin está confirmada**: canción completa con letra, voz y mezcla (29-11-2026; verificada de nuevo con la versión actual el 14-12-2026).
 - No incluye la **voz clonada (RVC)**. No existe versión para Windows.
 - Las funciones con servicios externos (Gemini, YouTube, Pixabay, Pexels) dependen de tus claves y cuotas.
 - El programa **no publica por ti**: prepara el material y la subida la confirmas tú.
@@ -59,4 +59,4 @@ La tarjeta **«Créditos y firma»** de Cabra Beats controla lo que se añade a 
 
 ## Autoría y soporte
 
-Software de Maximiliano Olmos Sánchez para Island Crew Marketing. Soporte: **hola@islandcrew.es**.
+Software de [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. Soporte: **hola@islandcrew.es**.

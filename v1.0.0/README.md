@@ -30,4 +30,4 @@ Guía completa: `GUIA-RAPIDA.md`. Requisitos y compatibilidad: `REQUISITOS-Y-COM
 
 ## Autoría y soporte
 
-Software de Maximiliano Olmos Sánchez para Island Crew Marketing. Todos los derechos reservados; el uso gratuito se concede mediante la licencia libre descrita en `LICENCIA-LIBRE.md`. Soporte: **hola@islandcrew.es**.
+Software de [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. Todos los derechos reservados; el uso gratuito se concede mediante la licencia libre descrita en `LICENCIA-LIBRE.md`. Soporte: **hola@islandcrew.es**.

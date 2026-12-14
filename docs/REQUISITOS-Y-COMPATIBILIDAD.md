@@ -6,15 +6,16 @@
 - Conexión a internet solo para las funciones que usan servicios externos (claves de IA, publicar la carta). Carta Viva, el calendario y los vídeos se generan en tu Mac.
 - Sin permisos de administrador: se instala en tu usuario.
 - No hace falta instalar Python ni ffmpeg: van incluidos.
+- Para Cabra Beats (incluida desde la 1.1.0): 16 GB de memoria y 30 GB libres en un disco APFS o «Mac OS Plus»; los motores (unos 20 GB) se descargan de sus webs oficiales. Ver `CABRA-BEATS.md`.
 
 ## Compatibilidad verificada
 
 | Sistema | Resultado |
 |---|---|
-| macOS 26.4.1, Mac mini Apple M4 | Instalación, desinstalación, reinstalación y arranque de Centro de Control, Carta Viva y Cabra Social: comprobados |
+| macOS 26.4.1, Mac mini Apple M4 | Instalación, actualización, desinstalación, reinstalación y arranque de Centro de Control, Carta Viva y Cabra Social: comprobados. Cabra Beats: generación de música de principio a fin confirmada |
 | Otras versiones de macOS | **No probadas.** El instalador declara macOS 11 como mínimo técnico, sin verificación |
 | Mac con Intel | No incluido en esta versión |
-| Windows | No disponible todavía (sin pruebas en un equipo real) |
+| Windows 10/11 (64 bits) | Instalador aparte (1.0.0-RC3, sin Cabra Beats): instalada y funcionando |
 
 Solo se afirma compatibilidad con lo que se ha probado. Si lo usas en otra versión de macOS y falla, escríbenos a hola@islandcrew.es.
 
@@ -28,11 +29,10 @@ Google Gemini y Groq (textos, traducciones), Google/YouTube y Meta (conexiones, 
 
 | Entorno | Estado | Nota |
 |---|---|---|
-| macOS Apple Silicon (máquina de desarrollo, macOS 26.4.1) | PARCIAL | Instalación, reinstalación, ruta distinta, ruta con espacios, entorno mínimo, desinstalación y Hub probados. Clics nativos del asistente, escritura de datos por las apps y descarga por URL pública: NO TESTED. |
-| Segundo Mac limpio (Apple Silicon) | NO TESTED | Ver procedimiento manual abajo. |
-| macOS con chip Intel | NO COMPATIBLE | El paquete es solo arm64 y no se ha probado en Intel. |
-| Windows 10 | NO TESTED | Existe un instalador Windows candidato (1.0.0-RC3, sin firmar) construido y revisado solo desde macOS; nunca se ha ejecutado en Windows y no forma parte de este paquete macOS. |
-| Windows 11 | NO TESTED | Existe un instalador Windows candidato (1.0.0-RC3, sin firmar) construido y revisado solo desde macOS; nunca se ha ejecutado en Windows y no forma parte de este paquete macOS. |
+| macOS Apple Silicon (Mac mini M4, macOS 26.4.1) | PROBADO | Instalación, actualización, reinstalación, ruta distinta, ruta con espacios, entorno mínimo, desinstalación, Centro de Control y Cabra Beats (música de principio a fin) probados. |
+| Otros Mac con chip Apple u otras versiones de macOS | SIN VERIFICAR | Solo se afirma lo probado. Procedimiento manual abajo. |
+| macOS con chip Intel | NO COMPATIBLE | El paquete es solo arm64. |
+| Windows 10/11 (64 bits) | FUNCIONA | Instalador aparte (1.0.0-RC3, sin firma digital): instalado y funcionando; no forma parte de este paquete macOS y no incluye Cabra Beats. |
 
 ## Procedimiento manual para probar en un segundo Mac
 

@@ -1,10 +1,10 @@
 # Guía de usuario — Windows (RC3)
 
-Esta guía describe cómo está diseñado el instalador. **Los pasos no se han comprobado todavía en un Windows real.** Si algo no coincide, avísanos en hola@islandcrew.es.
+Esta guía describe los pasos del instalador para Windows. Si algo no coincide con lo que ves, avísanos en hola@islandcrew.es.
 
 1. **Descargar** el instalador desde la fuente oficial.
 2. **Verificar la integridad.** En PowerShell: `Get-FileHash .\IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe -Algorithm SHA256` y compara con `SHA256SUMS`. Si no coincide, no lo ejecutes.
-3. **Entender qué es RC3:** una versión candidata, previa a la final, pendiente de pruebas en Windows.
+3. **Entender qué es RC3:** el nombre de la versión publicada del instalador de Windows (1.0.0-RC3). Está instalada y funcionando en Windows 10/11.
 4. **Ejecutar** el instalador con doble clic.
 5. **Advertencias de Windows.** El instalador no está firmado, así que SmartScreen puede avisar. No las ignores sin más: continúa solo si el hash coincide y la descarga es de la fuente oficial. Si Windows o tu antivirus lo bloquean, no lo fuerces: escríbenos.
 6. **Completar la instalación.** Si falta el Visual C++ Redistributable, el instalador lo dirá y no instalará nada; instálalo desde Microsoft y repite.

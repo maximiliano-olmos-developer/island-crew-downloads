@@ -18,7 +18,7 @@
 
 **¿Qué ocurre si selecciono una carpeta de datos externa?** Funciona: el Centro y las aplicaciones leen y guardan en esa carpeta. Si el disco no está conectado cuando abres el Centro, aparece la alerta «No se encuentra la carpeta de datos» y los contadores muestran 0; conecta el disco y vuelve a abrir el Centro.
 
-**¿Funciona en Windows o en Mac con Intel?** Este paquete es solo para macOS con chip Apple y no funciona en Mac con Intel. Existe un instalador de Windows candidato (sin firmar), pero no se ha probado en Windows y aún no se distribuye.
+**¿Funciona en Windows o en Mac con Intel?** Este paquete es solo para macOS con chip Apple y no funciona en Mac con Intel. Para Windows 10/11 (64 bits) hay un instalador aparte (1.0.0-RC3, sin firma digital) que está instalado y funcionando; no incluye Cabra Beats. Mira `README-INSTALACION-WINDOWS.md`.
 
 **¿Incluye Cabra Beats?** Sí, desde la versión 1.1.0 de Mac. Los motores (unos 20 GB) se descargan de sus webs oficiales al final de la instalación o después; necesita 16 GB de memoria y 30 GB libres. En Windows todavía no está.
 

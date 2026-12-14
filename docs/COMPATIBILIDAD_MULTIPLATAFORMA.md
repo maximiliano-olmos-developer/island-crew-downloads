@@ -2,12 +2,9 @@
 
 | Plataforma | Paquete | Estado | Observaciones |
 |---|---|---|---|
-| macOS Apple Silicon (macOS 26.4.1, equipo de desarrollo) | ZIP 1.0.0 ARM64 | PARCIAL (validado en el equipo de desarrollo y en entornos aislados) | Instalación, reinstalación, ruta con espacios, desinstalación, Hub y datos probados. Clics nativos del asistente y escritura de datos por las apps: NO TESTED. |
-| Segundo Mac limpio | ZIP 1.0.0 ARM64 | NO TESTED | Procedimiento en `REQUISITOS-Y-COMPATIBILIDAD.md`. |
-| macOS Intel | — | NO COMPATIBLE | El paquete es arm64 y no se ha probado en Intel. |
-| Windows 10 x64 | Setup 1.0.0-RC3 | NO TESTED | **INSTALADOR DISPONIBLE — RC3 — PENDIENTE DE VALIDACIÓN EN WINDOWS REAL.** Sin prueba física. |
-| Windows 11 x64 | Setup 1.0.0-RC3 | NO TESTED | Ídem. |
+| macOS Apple Silicon (macOS 26.4.1, Mac mini M4) | ZIP 1.1.0 ARM64 | PROBADO | Instalación, actualización desde la 1.0.0, reinstalación, ruta con espacios, desinstalación y Centro de Control probados en cuentas aisladas. Cabra Beats (incluida en la 1.1.0): instalación de los motores y generación de música de principio a fin confirmadas. |
+| Otras versiones de macOS y otros Mac con chip Apple | ZIP 1.1.0 ARM64 | SIN VERIFICAR | El instalador declara macOS 11 como mínimo técnico; solo se afirma lo que se ha probado. Procedimiento en `REQUISITOS-Y-COMPATIBILIDAD.md`. |
+| macOS Intel | — | NO COMPATIBLE | El paquete es arm64. |
+| Windows 10/11 x64 | Setup 1.0.0-RC3 | FUNCIONA | Instalada y funcionando en Windows 10/11 (64 bits). Sin Cabra Beats. Instalador sin firma digital: SmartScreen puede avisar. |
 
-Windows no figura como incompatible: simplemente no está validado. Esta matriz solo cambiará con pruebas reales.
-
-Diferencias entre los dos paquetes: la versión Windows RC3 incorpora las correcciones de la carpeta de datos, los avisos del Centro y la identidad del asistente de macOS. Faltan por comprobar en un Windows real el instalador, el desinstalador y todas las aplicaciones. Ver `Windows/ESTADO-VALIDACION-WINDOWS-RC3.md`.
+Diferencias entre los dos paquetes: la versión de Windows (1.0.0-RC3) incluye Centro de Control, Carta Viva y Cabra Social; Cabra Beats solo viene en la suite de Mac 1.1.0. Estado y límites de Windows en `ESTADO-VALIDACION-WINDOWS-RC3.md`.

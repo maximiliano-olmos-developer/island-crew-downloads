@@ -14,7 +14,7 @@ Deine Steuerzentrale für Speisekarten, Beiträge, Anzeigen und KI-Musik. Alles 
 
 ### 🍎 macOS
 
-**Version 1.1.0** · mit Cabra Beats<br>
+**Version 1.1.0 (stabil)** · mit Cabra Beats<br>
 Mac mit Apple-Chip (M1 oder neuer)
 
 **[⬇️ ZIP herunterladen · 71,8 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
@@ -36,6 +36,9 @@ Windows 10/11 (64 Bit)
 </td>
 </tr>
 </table>
+
+> [!IMPORTANT]
+> **Stabile Version, bereit zur Verteilung.** Auf dem Mac (1.1.0) sind Installation, Update und Deinstallation getestet, und Cabra Beats erstellt komplette Songs von Anfang bis Ende. Die Windows-Version (1.0.0-RC3) ist installiert und läuft unter Windows 10/11 (64 Bit). Die tatsächlichen Anforderungen und Grenzen stehen weiter unten unter „Status nach Plattform“.
 
 > [!NOTE]
 > **Neu in 1.1.0:** Cabra Beats (KI-Musik) ist jetzt in der Mac-Suite enthalten. Alle Versionen: [Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases).
@@ -131,7 +134,7 @@ flowchart LR
 
 | Plattform | Version | Status |
 |---|---|---|
-| macOS Apple Silicon | 1.1.0 (Vorabversion) | Installation, Update von 1.0.0 und Deinstallation in isolierten Konten getestet (macOS 26.4.1, Mac mini M4). Cabra Beats: Installation der Engines getestet und Musikerzeugung von Anfang bis Ende bestätigt (29.11.2026). |
+| macOS Apple Silicon | 1.1.0 (stabil) | Installation, Update von 1.0.0 und Deinstallation in isolierten Konten getestet (macOS 26.4.1, Mac mini M4). Cabra Beats: Installation der Engines getestet und Musikerzeugung von Anfang bis Ende bestätigt (29.11.2026). Am 14.12.2026 erneut mit einem kompletten Song bestätigt (Text, Gemini-Stimme und Mix). |
 | Windows x64 | 1.0.0-RC3 | Installiert und funktionsfähig unter Windows 10/11 (64 Bit). Cabra Beats ist in der Windows-Version noch nicht enthalten. |
 
 </details>
@@ -140,7 +143,7 @@ flowchart LR
 <summary><h2>Download prüfen (SHA-256)</h2></summary>
 
 ```
-macOS 1.1.0   4fd896474f551e4d3a17aee399469c67418753dd51bc92455971556d83fa5233
+macOS 1.1.0   c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
@@ -154,7 +157,7 @@ So prüfst du sie: [Integrität prüfen](docs/VERIFICAR-INTEGRIDAD.md) (auf Span
 | Version | Hinweis | SHA-256 |
 |---|---|---|
 | [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Ohne Cabra Beats. Ersetzt durch 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (separat)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Nicht mehr nötig: 1.1.0 enthält es. | `36203aec3baa211f…` |
+| [Cabra Beats 1.0.0 (separat)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Nicht mehr nötig: 1.1.0 enthält es. | `af6eaaf39226fa03…` |
 
 </details>
 

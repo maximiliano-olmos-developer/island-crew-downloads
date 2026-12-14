@@ -44,7 +44,7 @@ Sin telemetría. Funciona en tu Mac y no envía tus datos a Island Crew. Solo se
 ## Avisos de terceros
 Python, Pillow, segno y ffmpeg (compilación con componentes GPL): ver `THIRD-PARTY-NOTICES.txt`. Código fuente de FFmpeg bajo petición a hola@islandcrew.es.
 
-Software de Maximiliano Olmos Sánchez para Island Crew Marketing. Soporte: hola@islandcrew.es
+Software de [Maximiliano Olmos Sánchez](https://www.linkedin.com/in/maximiliano-olmos-sanchez/) para Island Crew Marketing. Soporte: hola@islandcrew.es
 
 ## Obligaciones de terceros
 ffmpeg (compilación GPL), FreeType/Pillow y demás componentes: ver `THIRD-PARTY-NOTICES.txt`. La revisión legal definitiva de estas obligaciones corresponde al titular.

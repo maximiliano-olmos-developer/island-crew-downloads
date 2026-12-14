@@ -32,7 +32,7 @@
 
 ### 🍎 macOS
 
-**版本 1.1.0** · 内含 Cabra Beats<br>
+**版本 1.1.0（稳定版）** · 内含 Cabra Beats<br>
 搭载 Apple 芯片的 Mac（M1 或更新）
 
 **[⬇️ 下载 ZIP · 71.8 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
@@ -54,6 +54,9 @@ Windows 10/11（64 位）
 </td>
 </tr>
 </table>
+
+> [!IMPORTANT]
+> **稳定版，可直接分发。** Mac 版（1.1.0）的安装、升级和卸载均已测试，Cabra Beats 可从头到尾生成完整歌曲。Windows 版（1.0.0-RC3）已安装并可在 Windows 10/11（64 位）上正常运行。实际的系统要求与限制见下方的“各平台状态”。
 
 > [!NOTE]
 > **1.1.0 新功能：** Cabra Beats（AI 音乐）现已内置在 Mac 版套件中。所有版本：[Releases](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases)。
@@ -189,7 +192,7 @@ flowchart LR
 
 | 平台 | 版本 | 状态 |
 |---|---|---|
-| macOS Apple Silicon | 1.1.0（预发布） | 已在隔离账户中测试安装、从 1.0.0 升级和卸载（macOS 26.4.1，Mac mini M4）。Cabra Beats：引擎安装已测试，从头到尾的音乐生成已确认（2026-11-29）。 |
+| macOS Apple Silicon | 1.1.0（稳定版） | 已在隔离账户中测试安装、从 1.0.0 升级和卸载（macOS 26.4.1，Mac mini M4）。Cabra Beats：引擎安装已测试，从头到尾的音乐生成已确认（2026-11-29）。2026-12-14 已用一首完整歌曲（歌词、Gemini 人声和混音）再次验证。 |
 | Windows x64 | 1.0.0-RC3 | 已在 Windows 10/11（64 位）上安装并正常运行。Windows 版暂不含 Cabra Beats。 |
 
 </details>
@@ -198,7 +201,7 @@ flowchart LR
 <summary><h2>校验你的下载（SHA-256）</h2></summary>
 
 ```
-macOS 1.1.0   4fd896474f551e4d3a17aee399469c67418753dd51bc92455971556d83fa5233
+macOS 1.1.0   c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
@@ -212,7 +215,7 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 | 版本 | 说明 | SHA-256 |
 |---|---|---|
 | [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | 不含 Cabra Beats。已被 1.1.0 取代。 | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0（单独）](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | 已不再需要：1.1.0 已包含。 | `36203aec3baa211f…` |
+| [Cabra Beats 1.0.0（单独）](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | 已不再需要：1.1.0 已包含。 | `af6eaaf39226fa03…` |
 
 </details>
 

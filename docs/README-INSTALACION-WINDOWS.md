@@ -1,6 +1,6 @@
 # Instalar Island Crew Suite 1.0.0-RC3 en Windows
 
-**Versión candidata (RC3), no validada todavía en un Windows físico.** Léete antes `ESTADO-VALIDACION-WINDOWS-RC3.md`.
+**Versión 1.0.0-RC3: instalada y funcionando en Windows 10/11 (64 bits).** Estado y límites en `ESTADO-VALIDACION-WINDOWS-RC3.md`.
 
 Requisitos: Windows 10 u 11 de 64 bits, unos 200 MB libres, y el Microsoft Visual C++ Redistributable 2015-2022 (x64), que el instalador comprueba. No necesita permisos de administrador: se instala para tu usuario.
 

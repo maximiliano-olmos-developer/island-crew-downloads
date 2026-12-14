@@ -1,10 +1,10 @@
 # Preguntas frecuentes — Windows
 
-**¿Funciona en Windows?** Existe un instalador para Windows 10/11 de 64 bits (RC3), pero todavía no se ha probado en un equipo Windows real.
+**¿Funciona en Windows?** Sí. El instalador para Windows 10/11 de 64 bits (1.0.0-RC3) está instalado y funcionando.
 
-**¿Está probado el instalador?** No en Windows. Se ha revisado su integridad y estructura desde macOS. Se publicará un resultado de pruebas cuando haya un equipo disponible.
+**¿Está probado el instalador?** Sí: está instalado y funcionando en Windows 10/11 (64 bits). Además se ha comprobado la integridad de sus ficheros (SHA-256) y la lógica de la carpeta de datos con pruebas automáticas.
 
-**¿Por qué aparece como RC3?** Porque es una versión candidata, pendiente de validar. No es la versión final.
+**¿Por qué aparece como RC3?** Es el nombre de la versión publicada del instalador de Windows (1.0.0-RC3). Funciona; el nombre se conserva tal cual para que el archivo y su SHA-256 no cambien.
 
 **¿Por qué Windows muestra advertencias de seguridad?** Porque el instalador no está firmado. Verifica el SHA-256 antes de ejecutarlo y no ignores alertas sin comprobar el origen.
 
