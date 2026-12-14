@@ -35,7 +35,7 @@
 **Версия 1.1.0 (стабильная)** · с Cabra Beats<br>
 Mac на чипе Apple (M1 или новее)
 
-**[⬇️ Скачать ZIP · 71,8 МБ](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Скачать ZIP · 75,1 МБ](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Руководство: [установка](docs/INSTALACION.md) · [FAQ](docs/FAQ.md) (на испанском)</sub>
 
@@ -71,7 +71,7 @@ Windows 10/11 (64 бита)
 
 | 1️⃣ | 2️⃣ | 3️⃣ |
 |:---:|:---:|:---:|
-| **Скачай**<br>ZIP (Mac) или EXE (Windows) | **Открой установщик**<br>Mac: правый клик по `Instalar-Mac.command` → Открыть | **Вставь бесплатную лицензию**<br>на шаге 3 мастера |
+| **Скачай**<br>ZIP (Mac) или EXE (Windows) | **Открой установщик**<br>Mac: двойной клик по *Instalar Island Crew Suite* | **Вставь бесплатную лицензию**<br>на шаге 3 мастера |
 
 > [!TIP]
 > На Mac установщик в конце предлагает скачать движки Cabra Beats (около 20 ГБ). Это можно сделать и позже. Подробнее ниже, в разделе «Установка».
@@ -164,7 +164,7 @@ flowchart LR
 
 1. Скачай ZIP и (по желанию) проверь его SHA-256.
 2. Дважды щёлкни, чтобы распаковать его.
-3. Правый клик (или клик с Control) по `Instalar-Mac.command` → **Открыть** → **Открыть**. macOS предупреждает, потому что программа пока не подписана платным сертификатом Apple.
+3. Дважды щёлкни по **Instalar Island Crew Suite** — приложению в распакованной папке. Оно подписано и нотаризовано Apple, поэтому правый клик не нужен. Если macOS спросит, открыть ли приложение, нажми **Открыть**. Не вынимай его из папки: ему нужны файлы рядом.
 4. Следуй мастеру и вставь бесплатную лицензию на шаге 3.
 5. В конце установщик спросит, **скачать ли сейчас движки Cabra Beats**. Это можно сделать позже с помощью `Instalar-Motores-Cabra-Beats.command`.
 
@@ -201,7 +201,7 @@ flowchart LR
 <summary><h2>Проверь загрузку (SHA-256)</h2></summary>
 
 ```
-macOS 1.1.0   c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41
+macOS 1.1.0   d2c82924f4bd586acc4e3a0da92e5c312cd9dd2f1985875ad1246ea6ada9be70
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
@@ -215,7 +215,7 @@ Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 | Версия | Примечание | SHA-256 |
 |---|---|---|
 | [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Без Cabra Beats. Заменена версией 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (отдельно)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `af6eaaf39226fa03…` |
+| [Cabra Beats 1.0.0 (отдельно)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Больше не нужна: 1.1.0 её включает. | `dd054defcf2ce4c0…` |
 
 </details>
 

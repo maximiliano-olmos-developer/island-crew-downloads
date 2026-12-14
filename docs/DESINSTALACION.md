@@ -4,7 +4,7 @@
 
 ## Desinstalar
 1. Abre la carpeta `IslandCrewSuite-1.1.0-macos-arm64` (la del ZIP).
-2. Clic derecho sobre `Desinstalar-Mac.command` → **Abrir**.
+2. Haz doble clic en `Desinstalar-Mac.command`. Si macOS avisa, clic derecho → **Abrir**.
 3. Verás el mensaje «Island Crew Suite desinstalada. Tus cartas y datos NO se han borrado.»
 
 Se eliminan: la carpeta del programa (`~/Library/Application Support/IslandCrewSuite/programa`) y los lanzadores (Island Crew Suite, Carta Viva, Publicaciones y Anuncios) de `~/Applications` y del Escritorio.

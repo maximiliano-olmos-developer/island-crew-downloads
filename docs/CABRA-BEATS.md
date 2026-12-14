@@ -12,9 +12,9 @@
 
 ## Instalar
 
-1. Instala la suite 1.1.0 (`Instalar-Mac.command`, ver [Instalación](INSTALACION.md)).
+1. Instala la suite 1.1.0 (**Instalar Island Crew Suite**, ver [Instalación](INSTALACION.md)).
 2. Al terminar, el instalador pregunta **«¿Descargar ahora los motores de Cabra Beats?»**. Escribe `s` y pulsa Intro. Puede tardar bastante.
-3. Si dijiste que no, hazlo cuando quieras con doble clic (clic derecho → Abrir) en `Instalar-Motores-Cabra-Beats.command` (está en la carpeta del ZIP).
+3. Si dijiste que no, hazlo cuando quieras con doble clic en `Instalar-Motores-Cabra-Beats.command` (está en la carpeta del ZIP; si macOS avisa, clic derecho → Abrir).
 4. Abre **Island Crew Suite** y pulsa **Cabra Beats** (o abre el icono «Cabra Beats Island Crew»).
 
 ## Qué se descarga y de dónde

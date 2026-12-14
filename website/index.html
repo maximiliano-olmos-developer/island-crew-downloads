@@ -30,8 +30,8 @@ code,pre{font-family:ui-monospace,monospace;font-size:.85rem;word-break:break-al
 <div class="c"><b>macOS (Mac con chip Apple)</b> <span class="t">v1.1.0 · estable</span><br>
 <span class="m"><b>Versión estable, lista para distribuir.</b> Incluye Cabra Beats (música con IA). Instalación, actualización y desinstalación probadas en macOS 26.4.1 (Mac mini M4); Cabra Beats crea canciones completas de principio a fin.</span><br><br>
 <a class="b" href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip">Descargar para macOS</a><br><br>
-<span class="m">Fecha de publicación:</span> 23 de noviembre de 2026<br><span class="m">Actualizado:</span> 14 de diciembre de 2026 (mismo archivo, reconstruido con la versión actual de Cabra Beats)<br><span class="m">Archivo:</span> <code>IslandCrewSuite-1.1.0-macos-arm64.zip</code> (71 793 815 bytes)<br>
-<span class="m">SHA-256:</span> <code>c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41</code></div>
+<span class="m">Fecha de publicación:</span> 23 de noviembre de 2026<br><span class="m">Actualizado:</span> 14 de diciembre de 2026 (mismo archivo, reconstruido con la versión actual de Cabra Beats y con el instalador firmado y notarizado por Apple)<br><span class="m">Archivo:</span> <code>IslandCrewSuite-1.1.0-macos-arm64.zip</code> (75 083 798 bytes)<br>
+<span class="m">SHA-256:</span> <code>d2c82924f4bd586acc4e3a0da92e5c312cd9dd2f1985875ad1246ea6ada9be70</code></div>
 <div class="c"><b>Windows 10/11 (64 bits)</b> <span class="t">1.0.0-RC3 · funciona en Windows</span><br><span class="m"><b>Instalada y funcionando en Windows 10/11 (64 bits).</b> Todavía sin Cabra Beats. El instalador no lleva firma digital y Windows puede mostrar un aviso de seguridad (SmartScreen).</span><br><br><a class="b" href="https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-rc3-windows-x64/IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe">Descargar para Windows</a><br><br><span class="m">Archivo:</span> <code>IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe</code> (28 429 608 bytes)<br><span class="m">SHA-256:</span> <code>6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24</code><br><span class="m">Requiere el Visual C++ Redistributable 2015-2022 (x64). Limitaciones en <code>ESTADO-VALIDACION-WINDOWS-RC3.md</code>.</span></div>
 <div class="c"><b>Mac con Intel</b> <span class="t">No disponible</span></div>
 </div>
@@ -45,22 +45,22 @@ code,pre{font-family:ui-monospace,monospace;font-size:.85rem;word-break:break-al
 <h2>Instalación</h2>
 <ol><li>Comprueba la huella: <code>shasum -a 256 IslandCrewSuite-1.1.0-macos-arm64.zip</code> y compárala con la de arriba.</li>
 <li>Descomprime el ZIP.</li>
-<li>Clic derecho en <code>Instalar-Mac.command</code> → Abrir → Abrir (el programa aún no lleva firma de pago de Apple).</li>
+<li>Doble clic en <b>Instalar Island Crew Suite</b>, la app de la carpeta descomprimida (firmada y notarizada por Apple). Si macOS pregunta si quieres abrirla, pulsa Abrir. No la saques de la carpeta.</li>
 <li>En el paso 3 del asistente pega la licencia libre:</li></ol>
 <div class="c"><b>Licencia libre</b><pre>eyJjYWR1Y2EiOiBudWxsLCAiY2xpZW50ZSI6ICJMaWNlbmNpYSBsaWJyZSBJc2xhbmQgQ3JldyBTdWl0ZSAxLjAiLCAiZmFicmljYXMiOiBbImFudW5jaW9zIiwgImNhcnRhIiwgInB1YmxpY2FjaW9uZXMiXX0=.O_dncBAOe4YpHmS_CtyZoblfl2wvCkhRtLjGAzghHOHMPiINdTbqS8GAx03x6ZwSamOPpLpxpf7taoegjNvxBw==</pre></div>
 
 <h2>Verificar e instalar en Windows (RC3)</h2><p>En PowerShell: <code>Get-FileHash .\IslandCrewSuite-Setup-1.0.0-RC3-win-x64.exe -Algorithm SHA256</code>; debe coincidir con la huella de la tarjeta de Windows. El instalador no está firmado, así que SmartScreen puede avisar: no lo ejecutes si el hash no coincide o no lo has descargado de la fuente oficial. Tus datos se conservan al desinstalar.</p>
 <h2>Aviso de seguridad de macOS</h2>
-<p>Esta aplicación <b>no está notarizada por Apple</b> (la notarización requiere una cuenta de pago). Por eso macOS puede avisar al abrir el instalador. No hace falta desactivar ninguna protección del sistema: usa clic derecho → Abrir y confirma. Si prefieres no hacerlo, comprueba el SHA-256 y espera a una versión notarizada.</p>
+<p>El instalador de Mac (la app «Instalar Island Crew Suite») va <b>firmado y notarizado por Apple</b>, así que se abre con doble clic. Si macOS pregunta si quieres abrirlo porque viene de internet, pulsa Abrir: no hace falta desactivar ninguna protección del sistema. El resto del contenido del ZIP (Python, FFmpeg y la suite) no está notarizado: el instalador lo copia a tu carpeta personal y le quita la marca de cuarentena. Comprueba antes el SHA-256 de la descarga.</p>
 <h2>Seguridad y privacidad</h2>
 <p>Sin telemetría: no envía tus datos a Island Crew. Solo se conecta a internet si usas funciones con servicios externos (Google Gemini/YouTube, Groq, Meta, Pixabay, Pexels) con tus propias claves. Las claves se guardan en un archivo local de tu usuario, sin cifrar y con lectura solo para ti, no en el Llavero de macOS. La licencia libre se comprueba sin conexión.</p>
 
 <h2>Limitaciones</h2>
-<ul><li>macOS: solo chip Apple. Windows: instalador sin firma digital (SmartScreen puede avisar) y sin Cabra Beats por ahora.</li><li>Sin firma ni notarización de Apple: macOS avisa al abrir.</li><li>Cabra Beats (Mac) va dentro de la suite 1.1.0; sus motores de IA se descargan de internet (unos 20 GB).</li><li>Las integraciones con servicios externos dependen de tus claves y cuotas y no están garantizadas.</li><li>El programa prepara el contenido; la publicación en redes la haces tú.</li></ul>
+<ul><li>macOS: solo chip Apple. Windows: instalador sin firma digital (SmartScreen puede avisar) y sin Cabra Beats por ahora.</li><li>Solo el instalador de Mac está notarizado por Apple; el resto del contenido del ZIP (Python, FFmpeg y la suite) no lo está.</li><li>Cabra Beats (Mac) va dentro de la suite 1.1.0; sus motores de IA se descargan de internet (unos 20 GB).</li><li>Las integraciones con servicios externos dependen de tus claves y cuotas y no están garantizadas.</li><li>El programa prepara el contenido; la publicación en redes la haces tú.</li></ul>
 
 <h2>Preguntas frecuentes</h2>
 <div class="c"><b>¿Es realmente gratis?</b><br>Sí. No hay pagos, suscripciones ni registro.</div>
-<div class="c"><b>¿Qué hago si macOS dice que no puede verificar el desarrollador?</b><br>Usa clic derecho → Abrir sobre el instalador.</div>
+<div class="c"><b>¿Qué hago si el instalador no se abre?</b><br>Comprueba que has descomprimido el ZIP completo y abre «Instalar Island Crew Suite» desde la carpeta descomprimida, sin sacarla de ella. Si sigue sin abrir, usa Terminal: escribe <code>bash </code> (con espacio), arrastra <code>Instalar-Mac.command</code> y pulsa Intro.</div>
 <div class="c"><b>¿Se borran mis datos al desinstalar?</b><br>No. El desinstalador elimina los programas, no tus cartas ni tu configuración.</div>
 <div class="c"><b>¿Necesito claves de IA?</b><br>No para abrir los programas; sí para los textos y traducciones automáticos. Son gratuitas y las obtienes tú.</div>
 <div class="c"><b>Soporte</b><br>hola@islandcrew.es</div>

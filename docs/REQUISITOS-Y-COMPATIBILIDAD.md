@@ -38,7 +38,7 @@ Google Gemini y Groq (textos, traducciones), Google/YouTube y Meta (conexiones, 
 
 1. Usa un Mac con chip Apple y un usuario sin Island Crew instalado.
 2. Descarga el ZIP y comprueba su SHA-256 con `shasum -a 256` frente a `SHA256SUMS`.
-3. Descomprime, ejecuta `Instalar-Mac.command` (clic derecho, Abrir) y anota cualquier aviso de macOS.
+3. Descomprime, haz doble clic en **Instalar Island Crew Suite** y anota cualquier aviso de macOS.
 4. Abre el asistente: pega la licencia libre, elige carpeta de datos, guarda claves.
 5. Abre el Centro, Carta Viva, Publicaciones y Anuncios.
 6. Con una carpeta de datos vacía, comprueba que el Centro no muestra alertas falsas; desconecta un disco externo y comprueba el aviso.

@@ -35,7 +35,7 @@ Twoje centrum sterowania menu, postami, reklamami i muzyką AI. Wszystko w jedny
 **Wersja 1.1.0 (stabilna)** · z Cabra Beats<br>
 Mac z układem Apple (M1 lub nowszy)
 
-**[⬇️ Pobierz ZIP · 71,8 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Pobierz ZIP · 75,1 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Przewodnik: [instalacja](docs/INSTALACION.md) · [FAQ](docs/FAQ.md) (po hiszpańsku)</sub>
 
@@ -71,7 +71,7 @@ Windows 10/11 (64 bity)
 
 | 1️⃣ | 2️⃣ | 3️⃣ |
 |:---:|:---:|:---:|
-| **Pobierz**<br>ZIP (Mac) lub EXE (Windows) | **Otwórz instalator**<br>Mac: prawy klik na `Instalar-Mac.command` → Otwórz | **Wklej darmową licencję**<br>w kroku 3 kreatora |
+| **Pobierz**<br>ZIP (Mac) lub EXE (Windows) | **Otwórz instalator**<br>Mac: dwuklik na *Instalar Island Crew Suite* | **Wklej darmową licencję**<br>w kroku 3 kreatora |
 
 > [!TIP]
 > Na Macu instalator na końcu proponuje pobranie silników Cabra Beats (około 20 GB). Możesz to zrobić później. Więcej szczegółów poniżej, w części „Instalacja”.
@@ -164,7 +164,7 @@ flowchart LR
 
 1. Pobierz ZIP i (opcjonalnie) sprawdź jego SHA-256.
 2. Kliknij dwukrotnie, aby go rozpakować.
-3. Kliknij prawym przyciskiem (lub z klawiszem Control) `Instalar-Mac.command` → **Otwórz** → **Otwórz**. macOS ostrzega, bo program nie jest jeszcze podpisany płatnym certyfikatem Apple.
+3. Kliknij dwukrotnie **Instalar Island Crew Suite**, aplikację w rozpakowanym folderze. Jest podpisana i notaryzowana przez Apple, więc prawy przycisk nie jest potrzebny. Jeśli macOS zapyta, czy otworzyć aplikację, kliknij **Otwórz**. Nie wyjmuj jej z folderu: potrzebuje plików obok siebie.
 4. Postępuj zgodnie z kreatorem i wklej darmową licencję w kroku 3.
 5. Na końcu instalator zapyta, czy **pobrać teraz silniki Cabra Beats**. Możesz to zrobić później za pomocą `Instalar-Motores-Cabra-Beats.command`.
 
@@ -201,7 +201,7 @@ flowchart LR
 <summary><h2>Sprawdź pobrany plik (SHA-256)</h2></summary>
 
 ```
-macOS 1.1.0   c5baae272d8d1b5d5ebc87544ab9805a4443d90c001827764f418f3501ddbc41
+macOS 1.1.0   d2c82924f4bd586acc4e3a0da92e5c312cd9dd2f1985875ad1246ea6ada9be70
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
@@ -215,7 +215,7 @@ Jak sprawdzić: [Weryfikacja integralności](docs/VERIFICAR-INTEGRIDAD.md) (po h
 | Wersja | Uwaga | SHA-256 |
 |---|---|---|
 | [macOS 1.0.0](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.0.0-macos-arm64/IslandCrewSuite-1.0.0-macos-arm64.zip) | Bez Cabra Beats. Zastąpiona przez 1.1.0. | `b9d6f1ed80d4bdfc…` |
-| [Cabra Beats 1.0.0 (osobno)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Już niepotrzebne: 1.1.0 je zawiera. | `af6eaaf39226fa03…` |
+| [Cabra Beats 1.0.0 (osobno)](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-cabra-beats-v1.0.0-macos-arm64/IslandCrewSuite-CabraBeats-1.0.0-macos-arm64.zip) | Już niepotrzebne: 1.1.0 je zawiera. | `dd054defcf2ce4c0…` |
 
 </details>
 

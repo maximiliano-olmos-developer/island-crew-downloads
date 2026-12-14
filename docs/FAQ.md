@@ -12,9 +12,9 @@
 
 **¿Cómo verifico la descarga?** `shasum -a 256 archivo.zip` en Terminal y compara con el SHA-256 publicado (`SHA256SUMS`). Mira `VERIFICAR-INTEGRIDAD.md`.
 
-**¿Cómo desinstalo?** Con `Desinstalar-Mac.command` (clic derecho → Abrir). No borra tus datos. Mira `DESINSTALACION.md`.
+**¿Cómo desinstalo?** Con `Desinstalar-Mac.command` (doble clic; si macOS avisa, clic derecho → Abrir). No borra tus datos. Mira `DESINSTALACION.md`.
 
-**¿Qué hago si no se abre?** (1) Usa clic derecho → Abrir sobre el instalador o el lanzador. (2) Si sigue sin abrir, usa Terminal: `bash ` + arrastrar `Instalar-Mac.command` + Intro. (3) Comprueba que tu Mac tiene chip Apple: en Intel no funciona. (4) Escribe a hola@islandcrew.es indicando tu versión de macOS.
+**¿Qué hago si no se abre?** (1) Comprueba que has descomprimido el ZIP completo y que abres **Instalar Island Crew Suite** desde la carpeta descomprimida, sin sacarla de ella. (2) Si sigue sin abrir, usa Terminal: `bash ` + arrastrar `Instalar-Mac.command` + Intro. (3) Comprueba que tu Mac tiene chip Apple: en Intel no funciona. (4) Escribe a hola@islandcrew.es indicando tu versión de macOS.
 
 **¿Qué ocurre si selecciono una carpeta de datos externa?** Funciona: el Centro y las aplicaciones leen y guardan en esa carpeta. Si el disco no está conectado cuando abres el Centro, aparece la alerta «No se encuentra la carpeta de datos» y los contadores muestran 0; conecta el disco y vuelve a abrir el Centro.
 
