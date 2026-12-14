@@ -21,4 +21,9 @@
 
 **Status:** install, upgrade from 1.0.0 and uninstall tested in isolated accounts (macOS 26.4.1, Mac mini M4). Engine installation was tested on a clean Mac with the standalone Cabra Beats package. **End-to-end music generation is not confirmed**, hence pre-release. Not Apple-signed: right-click → Open.
 
-**SHA-256:** `c6406506cb95f40ab78bd6092c334c1dadf094d0a22897ddf3b7c86a7339502a`
+## Actualización del 14 de diciembre de 2026 / Update of 14 December 2026
+**Español:** el ZIP se ha reconstruido con la versión actual de Cabra Beats (mismo nombre de archivo; la suite sigue siendo la 1.1.0): ajuste de memoria para el motor en Macs de 16 GB (se aplica solo a tu copia local del motor, con copia de seguridad y reversible), guardián de disco, panel «Sistema» y voz Gemini con varias claves (opcional). Si ya tenías la 1.1.0, vuelve a ejecutar `Instalar-Mac.command`: no borra tus cartas, tus datos ni los motores descargados. Ha pasado las pruebas automáticas y una instalación de prueba en una carpeta de usuario aislada.
+
+**English:** the ZIP was rebuilt with the current Cabra Beats (same file name; the suite is still 1.1.0): a memory tweak for the engine on 16 GB Macs (applied only to your local copy of the engine, with a backup, reversible), disk guard, "Sistema" panel and Gemini voice with several keys (optional). If you already have 1.1.0, run `Instalar-Mac.command` again: it keeps your cards, your data and the downloaded engines. It passed the automated tests and a trial install in an isolated home folder.
+
+**SHA-256:** `4fd896474f551e4d3a17aee399469c67418753dd51bc92455971556d83fa5233`

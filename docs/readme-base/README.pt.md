@@ -17,7 +17,7 @@ O teu centro de controlo para cartas, publicações, anúncios e música com IA.
 **Versão 1.1.0** · inclui o Cabra Beats<br>
 Mac com chip Apple (M1 ou posterior)
 
-**[⬇️ Descarregar o ZIP · 71,7 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
+**[⬇️ Descarregar o ZIP · 71,8 MB](https://github.com/maximiliano-olmos-developer/island-crew-downloads/releases/download/island-crew-suite-v1.1.0-macos-arm64/IslandCrewSuite-1.1.0-macos-arm64.zip)**
 
 <sub>Guia: [instalação](docs/INSTALACION.md) · [FAQ](docs/FAQ.md) (em espanhol)</sub>
 
@@ -140,7 +140,7 @@ flowchart LR
 <summary><h2>Verifica a tua descarga (SHA-256)</h2></summary>
 
 ```
-macOS 1.1.0   c6406506cb95f40ab78bd6092c334c1dadf094d0a22897ddf3b7c86a7339502a
+macOS 1.1.0   4fd896474f551e4d3a17aee399469c67418753dd51bc92455971556d83fa5233
 Windows RC3   6eccc2decd5dc41fdc57805f102a4f37aa0fde71e22d7ab7814c0a40ea94da24
 ```
 
