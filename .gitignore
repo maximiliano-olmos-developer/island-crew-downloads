@@ -1,3 +1,5 @@
 RELEASE-ASSETS/*.zip
 .DS_Store
 RELEASE-ASSETS-WINDOWS-RC3/*.exe
+__pycache__/
+*.pyc
